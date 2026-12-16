@@ -1,0 +1,45 @@
+body{
+    font-family: Comic Sans MS, sans-serif;
+    background-color: #24152D; /* ameixa profundo */
+
+}
+.servicos{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.card{
+    color: #211426;
+    border: 1px solid aliceblue;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    background-color: orchid;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h1{
+    color: black;
+}
+
+.card p{
+    color: black;
+}
+
+.card-destaque {
+  background-color: #925CE0;
+  border: 3px solid #5A1E9E; /* roxo intenso */
+}
+
+.card-sucesso {
+  background-color: #EA6FA8;
+  border: 3px solid #A51F60; /* rosa intenso */
+}
+
+.card-promocional {
+  background-color: #E84B5A;
+  border: 3px solid #A5142B; /* vermelho intenso */
+}
